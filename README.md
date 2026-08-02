@@ -2,43 +2,38 @@
 <img width="740" height="440" alt="Traverse HexTek" src="https://github.com/user-attachments/assets/b1da00ec-cbe4-4b09-bae2-604475fe57c6" />
 </div>
 
-# Traverse: HexTek
-### A magic and tech exploration modpack for NeoForge 1.21.1 | Alpha Development Build
+## Traverse: HexTek
+**Magic-meets-machinery modpack for NeoForge 1.21.1.**
 
-## Download
-[Download Latest Release](https://www.technicpack.net/modpack/traverse-hextek.2017093)
+![Status: Alpha](https://img.shields.io/badge/status-alpha-orange)
+![Loader: NeoForge](https://img.shields.io/badge/loader-NeoForge%201.21.1-blue)
+![Mods](https://img.shields.io/badge/mods-359-brightgreen)
 
-## About
-Traverse: HexTek is a NeoForge 1.21.1 modpack built around the fusion of deep magic systems and complex tech automation, set against a world worth exploring. Four distinct magic systems — anchored by Ars Nouveau's spell-crafting ecosystem — run alongside four tech systems including AE2, Mekanism, Create, and Allthemodium progression. Five custom dimensions, a fully rebuilt worldgen stack using the Stardust Labs suite, and over a dozen structure mods give the world density and purpose. Every system is designed to intersect — magic bridges to tech, tech feeds back into magic — so no playstyle exists in isolation.
-
-This is an alpha development build. Not for public distribution.
-
-## What is Traverse?
-The world should feel worth walking through. That's the design principle behind Traverse: HexTek. Terralith reshapes the overworld with 85+ biomes. Nullscape rebuilds the End. Incendium rebuilds the Nether. YUNG's Suite replaces every vanilla structure with something worth finding. Moog's Suite fills the skies, seas, and hell with new places to stumble into. Five dimensions — from the Aether to the Twilight Forest to the Undergarden — give the world vertical depth beyond the overworld.
-
-Traverse is not a pack you rush through to reach endgame automation. The world is the content.
-
-## Player Types
-**The Arcanist** — Your path starts with Ars Nouveau and never really ends. Four magic systems(Ars Nouveau, Iron's Spells, Mystical Agriculture, Dark & Soul Magic), 28 magic mods, and a spell crafting ecosystem that bridges into AE2, Create, and Mekanism mean your magic tools never hit a ceiling.
-
-**The Engineer** — AE2 networks, Mekanism ore processing, Create automation, and Draconic Evolution endgame give you a full tech progression from early RF generation to ME-driven megabuilds.
-
-**The Explorer** — Five dimensions, six structure categories, YUNG's full vanilla overhaul suite, and a Stardust Labs worldgen stack built for discovery. There is always somewhere new to go.
-
-**The Builder** — 17 building mods including the full Macaw's suite, Chipped, and connected glass systems give you the blocks to make the things you build actually look like you meant them.
-
-**The Hybrid** — The pack is designed for this. Magic and tech are bridged at the system level. Ars bridges to Create, AE2, and Mekanism. Soulshards feeds into AE2. Mystical Agriculture integrates with automation. Playing one system in isolation is a choice, not a requirement.
-
+---
+## Overview
+Traverse: HexTek is a ground-up fusion of **Hexxit** and **Tekkit**, rebuilt for NeoForge 1.21.1. It's not a straight port — it's a curated 359-mod pack built on the idea that Hexxit's adventure-and-magic identity and Tekkit's industrial-automation identity complement each other far better than either pack alone ever showed.
+The pack is currently in **active alpha development** — expect breaking changes, mod additions/removals, and rebalancing between releases.
+## Lineage
+**Hexxit heritage:** The Twilight Forest, The Aether, Hexxit Gear R, Reliquary, Soul Shards, Infernal Mobs, Chococraft, Extra Bows, and Dimensional Doors carry forward the original adventure-and-exploration identity almost unchanged. The dungeon-hunting backbone — YUNG's Suite, Moog's Suite, Dungeon Crawl, When Dungeons Arise, New Classic Battle Towers — is a direct spiritual descendant of Hexxit's structure-heavy world generation.
+**Tekkit heritage:** Project Red is the modern successor to RedPower, ProjectE continues the Equivalent Exchange 2 lineage, and Railcraft Reborn keeps the original rail obsession alive. Balkon's WeaponMod: Legacy — a genuine Tekkit-era mod — is also present. A full modern tech stack (Applied Energistics 2, Mekanism, Create, Immersive Engineering, Draconic Evolution, Powah) builds on top of that foundation.
+## Highlights
+- **Adventure & Loot** — Apotheosis, Artifacts, Relics, YUNG's Suite, Moog's Suite
+- **Magic** — Ars Nouveau, Iron's Spells 'n Spellbooks, Occultism, Mystical Agriculture, ProjectE
+- **Tech & Automation** — Applied Energistics 2, Mekanism, Create, Immersive Engineering, Project Red
+- **Building & Aesthetics** — Macaw's Suite, Chipped, Supplementaries
+- **Performance** — Sodium, Lithium, ModernFix, FerriteCore
+Full modlist with links to every mod's CurseForge/Modrinth page is maintained in our personal Airtable Base and mirrored in the modpacks permissions listing.
 ## Installation
-Traverse: HexTek is currently in alpha development and is only available through the Technic Launcher. Playtesters wanted.
-
-1. Download the [Technic Launcher](https://www.technicpack.net/)
-2. Search for "Traverse: HexTek" (or use the [direct modpack link](https://www.technicpack.net/modpack/traverse-hextek.2017093))
-3. Install and play
-
-**Note:** This is an active development snapshot and is not representative of a final release. Do not redistribute outside of the Technic listing.
-
-## Part of AperturePlex
-Traverse: HexTek is developed under the AperturePlex network — a collection of Minecraft servers and modpack projects built and maintained by the same team. AperturePlex projects share infrastructure, playtesting pipelines, and a development philosophy: build things worth playing, not things worth shipping fast.
+Download the pack via [Technic Launcher](https://www.technicpack.net/modpack/traverse-hextek.2017093)
+## Permissions & Licensing
+Every mod included is used in accordance with its distribution license. A full permissions listing with links to each mod's page is maintained for transparency and mod-author verification. If you're a mod author with a concern about inclusion, attribution, or licensing, please reach out on our [Discord](https://discord.gg/jRpUJga).
+## Reporting Issues
+Found a bug, crash, or balance issue? Open an issue on this repo or report it in the `#bug-reports` channel on Discord.
+## Credits
+Traverse: HexTek is built and curated by **RawrMaoster**. Full credit to every mod author whose work makes this pack possible — see the permissions listing for the complete list.
+## Links
+- **Technic:** [technicpack.net/modpack/traverse-hextek](https://www.technicpack.net/modpack/traverse-hextek.2017093)
+- **GitHub:** [github.com/RawrMaoster/traverse-hextek](https://github.com/RawrMaoster/traverse-hextek)
+- **Discord:** [discord.gg/jRpUJga](https://discord.gg/jRpUJga)
 
 Other AperturePlex projects and further information will be linked here as they become public.
